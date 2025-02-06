@@ -1,0 +1,1 @@
+And i need all the help out there, im not the greatest of game developers, but i know there are plenty out there. please contact me on 'post@ekhana.no' if you have a contribution to this all.
