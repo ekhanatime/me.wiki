@@ -1,4 +1,6 @@
-1. Game Elements & Mechanics
+# Ekhana, Chain of Hope
+
+## 1. Game Elements & Mechanics
 Achievements & Badges
 
 We’ll design badges for hitting “Helper Milestones” (helping 1, 5, 10, 50, 100+ people).
@@ -10,12 +12,12 @@ Every act of assistance earns XP, weighted by the star rating (e.g., a 5-star ra
 We’ll set up rank tiers (e.g., “Newcomer,” “Helper,” “Mentor”) that unlock new features as users level up.
 Daily & Weekly Challenges
 
-Implement a “Pay It Forward” challenge urging each participant to help at least two others within a set timeframe.
+Implement a **“Pay It Forward”** challenge urging each participant to help at least two others within a set timeframe.
 For variety, we’ll create skill-based quests or tasks tailored to users’ known abilities.
 Collaborative Events
 
 We’ll host regional or interest-based “Team Challenges” where members can tackle special problems together.
-Periodic “Global Help-a-thon” events will encourage widespread participation and give out community-wide rewards.
+Periodic **“Global Help-a-thon”** events will encourage widespread participation and give out community-wide rewards.
 Social & Group Features
 
 A Groups/Circles system will let people with shared interests or frequent collaboration stay organized.
@@ -26,7 +28,7 @@ A simple moderation system (downvotes, flags, or feedback) will help maintain a 
 Reputation scores will help illustrate who’s consistently dependable and foster trust among users.
 Global Map Integration
 
-A world map will show players’ approximate locations, highlighting areas with active helpers.
+A **world map** will show players’ approximate locations, highlighting areas with active helpers.
 We’ll add a heat map or clustering markers to visualize the busiest “help” areas and create regional leaderboards.
 2. Technical Approach & Scalability
 Front-End
@@ -85,8 +87,8 @@ Let’s collaborate closely on each step, keep the feedback loop open, and stay 
 
 If you have any questions or ideas, please feel free to share them. Let’s get this rolling!
 
-Best regards,
-[Christer A. Grevæg] [Me#1]
-Project Lead, Ekhana, chain of hope
-
 And i need all the help out there, im not the greatest of game developers, but i know there are plenty out there. please contact me on 'post@ekhana.no' if you have a contribution to this all.
+
+Best regards,
+[Christer A. Grevæg] **[Me#1]**
+_Project Lead, Ekhana, Chain of hope_
